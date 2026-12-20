@@ -1,0 +1,967 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>指尖gl小说_指尖gl小说在线阅读推荐_指尖gl小说书单榜单</title>
+<meta name="description" content="指尖gl小说是专注百合向创作的原创阅读站，提供指尖gl小说在线阅读、书单推荐、作家访谈与社区共读，题材涵盖校园、职场与古风。">
+<meta name="keywords" content="指尖gl小说,指尖gl小说在线阅读,指尖gl小说推荐,百合小说,原创小说书单">
+<meta name="author" content="指尖gl小说">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="指尖gl小说_指尖gl小说在线阅读推荐_指尖gl小说书单榜单">
+<meta property="og:description" content="指尖gl小说原创阅读站，精选百合向长篇小说、短篇连载与书单榜单。">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232f5c58'/%3E%3Cpath d='M20 46V18l24 14-24 14z' fill='%23f2c9a7'/%3E%3C/svg%3E">
+<style>
+:root{
+  --ink:#1d2b29;
+  --ink-soft:#41544f;
+  --paper:#f4f8f7;
+  --card:#ffffff;
+  --brand:#2f5c58;
+  --brand-2:#37776f;
+  --accent:#c96a52;
+  --accent-soft:#f5d9cf;
+  --line:#d5e2df;
+  --shadow:0 10px 30px rgba(29,43,41,.10);
+  --radius:16px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.8;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h1{font-size:clamp(1.7rem,4.2vw,2.9rem);letter-spacing:.5px}
+h2{font-size:clamp(1.35rem,2.8vw,2rem)}
+h3{font-size:clamp(1.05rem,1.7vw,1.25rem)}
+p{margin:0 0 1em}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(244,248,247,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.75rem 0;flex-wrap:wrap}
+.logo{
+  font-weight:800;font-size:1.2rem;letter-spacing:.5px;color:var(--brand);
+  display:flex;align-items:center;gap:.5rem;flex:0 0 auto;
+}
+.logo-mark{
+  width:2rem;height:2rem;border-radius:10px;background:linear-gradient(140deg,var(--brand),var(--brand-2));
+  display:grid;place-items:center;color:#fff;font-size:.95rem;font-weight:700;
+}
+.nav-toggle{
+  margin-left:auto;display:none;background:var(--brand);color:#fff;border:0;
+  padding:.5rem .85rem;border-radius:10px;font-size:.95rem;cursor:pointer;
+}
+.main-nav{display:flex;gap:.25rem;flex-wrap:wrap;margin-left:auto}
+.main-nav a{
+  padding:.45rem .8rem;border-radius:999px;font-size:.94rem;color:var(--ink-soft);
+  transition:background .2s ease,color .2s ease;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:#e3efec;color:var(--brand)}
+.main-nav a.active{background:var(--brand);color:#fff}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  padding:clamp(2.2rem,6vw,4.6rem) 0 clamp(2rem,5vw,3.6rem);
+  background:linear-gradient(160deg,#eef6f4 0%,#f4f8f7 45%,#f7ece6 100%);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.eyebrow{
+  display:inline-block;font-size:.82rem;letter-spacing:.16em;text-transform:uppercase;
+  color:var(--brand);background:#e0eeeb;padding:.28rem .8rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero h1 span{color:var(--brand)}
+.hero-lead{font-size:clamp(1rem,1.5vw,1.1rem);color:var(--ink-soft);max-width:34em}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;padding:.72rem 1.35rem;border-radius:999px;
+  font-size:.96rem;font-weight:600;border:1px solid transparent;cursor:pointer;
+  transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 18px rgba(47,92,88,.28)}
+.btn-primary:hover{background:var(--brand-2);transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--brand);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);transform:translateY(-2px)}
+.hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap;margin-top:2rem;padding-top:1.4rem;border-top:1px solid var(--line)}
+.hero-stats div strong{display:block;font-size:1.35rem;color:var(--brand)}
+.hero-stats div span{font-size:.85rem;color:var(--ink-soft)}
+.hero-figure{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);background:#fff}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover}
+
+/* generic sections */
+section{padding:clamp(2.6rem,6vw,4.6rem) 0}
+.section-head{max-width:46rem;margin-bottom:2rem}
+.section-head p{color:var(--ink-soft);margin-bottom:0}
+.section-tag{font-size:.82rem;letter-spacing:.16em;color:var(--accent);font-weight:700;text-transform:uppercase}
+
+/* about */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.about-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:clamp(1.2rem,3vw,2rem);box-shadow:var(--shadow);
+}
+.about-card ul{margin:0;padding-left:1.1rem;color:var(--ink-soft)}
+.about-card li{margin-bottom:.55rem}
+.about-figure{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.about-figure img{aspect-ratio:3/4;object-fit:cover}
+
+/* filter */
+.filter-bar{
+  display:flex;gap:.75rem;flex-wrap:wrap;align-items:center;
+  background:var(--card);border:1px solid var(--line);border-radius:999px;
+  padding:.6rem .8rem;margin-bottom:1.8rem;box-shadow:var(--shadow);
+}
+.search-box{display:flex;align-items:center;gap:.5rem;flex:1 1 220px;min-width:0}
+.search-box input{
+  flex:1;min-width:0;border:0;background:transparent;font-size:.96rem;color:var(--ink);
+  padding:.4rem .2rem;font-family:inherit;
+}
+.search-box input:focus-visible{outline:none}
+.search-box:focus-within{outline:2px solid var(--brand);outline-offset:4px;border-radius:999px}
+.tag-filters{display:flex;gap:.4rem;flex-wrap:wrap}
+.tag-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.34rem .8rem;border-radius:999px;font-size:.86rem;cursor:pointer;font-family:inherit;
+  transition:all .18s ease;
+}
+.tag-btn:hover{border-color:var(--brand);color:var(--brand)}
+.tag-btn.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.filter-count{font-size:.85rem;color:var(--ink-soft);width:100%}
+
+/* cards */
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(255px,1fr));gap:1.3rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#bcd3cf}
+.card-cover{position:relative;overflow:hidden;background:#e7f0ee}
+.card-cover img{aspect-ratio:3/4;object-fit:cover;transition:transform .4s ease}
+.card:hover .card-cover img{transform:scale(1.05)}
+.card-badge{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(47,92,88,.9);color:#fff;
+  font-size:.75rem;padding:.2rem .6rem;border-radius:999px;letter-spacing:.05em;
+}
+.card-body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;flex:1}
+.card-body h3{margin-bottom:.35rem;font-size:1.08rem}
+.card-meta{font-size:.82rem;color:var(--accent);margin-bottom:.5rem;font-weight:600}
+.card-body p{font-size:.9rem;color:var(--ink-soft);margin-bottom:.9rem}
+.card-foot{display:flex;align-items:center;gap:.5rem;margin-top:auto;flex-wrap:wrap}
+.count-btn,.fav-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  border-radius:999px;padding:.3rem .75rem;font-size:.82rem;cursor:pointer;font-family:inherit;
+  transition:all .18s ease;
+}
+.count-btn:hover,.fav-btn:hover{border-color:var(--brand);color:var(--brand)}
+.count-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:#a4492f}
+.fav-btn.faved{background:#e0eeeb;border-color:var(--brand);color:var(--brand)}
+.empty-tip{
+  grid-column:1/-1;text-align:center;padding:2.4rem 1rem;color:var(--ink-soft);
+  border:1px dashed var(--line);border-radius:var(--radius);background:#fff;
+}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.2rem}
+.step{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;position:relative;transition:transform .2s ease,box-shadow .2s ease;
+}
+.step:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.step-no{
+  font-size:.8rem;font-weight:800;letter-spacing:.1em;color:var(--brand);
+  background:#e0eeeb;display:inline-block;padding:.15rem .6rem;border-radius:999px;margin-bottom:.8rem;
+}
+.step p{font-size:.92rem;color:var(--ink-soft);margin-bottom:0}
+
+/* author */
+.author-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.2rem}
+.author-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;text-align:center;transition:transform .2s ease,box-shadow .2s ease;
+}
+.author-card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.author-card img{
+  width:6.2rem;height:6.2rem;border-radius:50%;object-fit:cover;margin:0 auto .9rem;
+  border:3px solid #e0eeeb;
+}
+.author-card h3{margin-bottom:.15rem}
+.author-role{font-size:.84rem;color:var(--accent);margin-bottom:.6rem;font-weight:600}
+.author-card p{font-size:.9rem;color:var(--ink-soft)}
+
+/* quote strip */
+.strip{
+  background:linear-gradient(135deg,var(--brand),#24514d);color:#eaf3f1;
+  border-radius:var(--radius);padding:clamp(1.6rem,4vw,2.8rem);
+  display:grid;grid-template-columns:1.4fr 1fr;gap:1.6rem;align-items:center;
+}
+.strip h2{color:#fff}
+.strip p{color:#cfe3df;margin-bottom:0}
+.strip-list{list-style:none;margin:0;padding:0;font-size:.92rem;color:#d8e9e5}
+.strip-list li{padding:.45rem 0;border-bottom:1px solid rgba(255,255,255,.14)}
+.strip-list li:last-child{border-bottom:0}
+
+/* FAQ */
+.faq{display:grid;gap:.8rem}
+.faq-item{
+  background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;cursor:pointer;font-family:inherit;
+  padding:1rem 1.2rem;font-size:1rem;font-weight:600;color:var(--ink);
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+}
+.faq-q:hover{color:var(--brand)}
+.faq-q .chev{transition:transform .25s ease;color:var(--brand);font-size:1.1rem}
+.faq-item.open .faq-q .chev{transform:rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem}
+.faq-a p{font-size:.93rem;color:var(--ink-soft);padding-top:.2rem}
+.faq-item.open .faq-a{max-height:30rem;padding-bottom:1.1rem}
+
+/* newsletter / cta */
+.cta-box{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:clamp(1.5rem,4vw,2.6rem);box-shadow:var(--shadow);text-align:center;
+}
+.cta-form{display:flex;gap:.7rem;flex-wrap:wrap;justify-content:center;margin-top:1.2rem}
+.cta-form input{
+  flex:1 1 240px;max-width:340px;padding:.72rem 1rem;border:1px solid var(--line);
+  border-radius:999px;font-family:inherit;font-size:.95rem;background:#fbfdfc;
+}
+.cta-form input:focus{outline:2px solid var(--brand);outline-offset:2px;border-color:transparent}
+.cta-msg{font-size:.9rem;color:var(--brand);min-height:1.4rem;margin-top:.8rem}
+
+/* footer */
+.site-footer{
+  background:#1d2b29;color:#cbdad6;padding:clamp(2rem,5vw,3rem) 0 1.4rem;margin-top:2rem;
+}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:1.8rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem}
+.site-footer a{color:#cbdad6;font-size:.92rem}
+.site-footer a:hover{color:#fff;text-decoration:underline}
+.site-footer ul{list-style:none;padding:0;margin:0}
+.site-footer li{margin-bottom:.45rem}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  font-size:.84rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;color:#9db3ae;
+}
+
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,2rem);
+  background:#1d2b29;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;z-index:120;
+  box-shadow:0 8px 24px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(29,43,41,.55);display:none;place-items:center;
+  padding:1.2rem;z-index:200;
+}
+.modal-mask.show{display:grid}
+.modal{
+  background:#fff;border-radius:18px;max-width:520px;width:100%;padding:clamp(1.3rem,4vw,2rem);
+  box-shadow:0 20px 50px rgba(0,0,0,.3);max-height:86vh;overflow:auto;
+}
+.modal h3{margin-bottom:.5rem}
+.modal p{font-size:.94rem;color:var(--ink-soft)}
+.modal .close-btn{
+  margin-top:1rem;background:var(--brand);color:#fff;border:0;border-radius:999px;
+  padding:.55rem 1.3rem;cursor:pointer;font-family:inherit;font-size:.92rem;
+}
+.modal form{display:grid;gap:.7rem;margin-top:1rem}
+.modal input,.modal textarea{
+  width:100%;padding:.6rem .8rem;border:1px solid var(--line);border-radius:10px;
+  font-family:inherit;font-size:.93rem;
+}
+.modal textarea{min-height:5rem;resize:vertical}
+.back-top{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1.05rem;
+  box-shadow:0 8px 20px rgba(47,92,88,.35);opacity:0;pointer-events:none;
+  transition:opacity .25s ease,transform .25s ease;z-index:90;
+}
+.back-top.show{opacity:1;pointer-events:auto}
+.back-top:hover{transform:translateY(-3px)}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .about-grid{grid-template-columns:1fr}
+  .strip{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .main-nav{
+    display:none;width:100%;flex-direction:column;margin:0;padding:.5rem 0;
+    border-top:1px solid var(--line);
+  }
+  .main-nav.open{display:flex}
+  .main-nav a{width:100%}
+  .header-inner{align-items:flex-start}
+  .hero-stats{gap:1.1rem}
+  .cards{grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:1rem}
+  .footer-grid{grid-template-columns:1fr}
+  .filter-bar{border-radius:18px}
+  .search-box{flex:1 1 100%}
+}
+@media (max-width:480px){
+  .cards{grid-template-columns:1fr}
+  .btn{width:100%;justify-content:center}
+  .hero-actions{flex-direction:column}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a href="#top" class="logo" aria-label="指尖gl小说 首页">
+      <span class="logo-mark" aria-hidden="true">指</span>指尖gl小说
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <a href="#top" class="active">首页</a>
+      <a href="#about">关于我们</a>
+      <a href="#books">作品书单</a>
+      <a href="#method">阅读方式</a>
+      <a href="#authors">驻站作家</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">原创百合向阅读平台</span>
+        <h1 id="hero-title">指尖gl小说，让每一次翻页都有<span>心跳的回响</span></h1>
+        <p class="hero-lead">指尖gl小说是一个以女性之间的情感书写为核心的原创阅读社区，收录校园、职场、古风、科幻与日常治愈等题材的长篇连载与短篇集。我们相信细腻的笔触可以承接复杂的心绪，也相信每一部被认真对待的指尖gl小说，都值得被更从容地读完。</p>
+        <div class="hero-actions">
+          <a href="#books" class="btn btn-primary">浏览精选书单</a>
+          <button class="btn btn-ghost" id="copyLinkBtn">复制本站链接</button>
+        </div>
+        <div class="hero-stats">
+          <div><strong>1,240+</strong><span>在架作品</span></div>
+          <div><strong>380 位</strong><span>签约驻站作家</span></div>
+          <div><strong>每日更新</strong><span>章节直达提醒</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1519791883288-dc8bd696e667?auto=format&fit=crop&w=900&q=80" alt="指尖gl小说阅读场景：柔光下的书页与指尖翻动的纸张" loading="eager" width="900" height="675">
+      </figure>
+    </div>
+  </section>
+
+  <section id="about" aria-labelledby="about-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-tag">About</span>
+        <h2 id="about-title">关于指尖gl小说</h2>
+        <p>我们把「指尖」理解为阅读与创作的最小单位：一次轻触、一页翻动、一句被写下来的心意。指尖gl小说因此把编辑流程、排版体验与社区氛围都围绕这一细节展开，让读者在海量内容里迅速找到与自己情绪同频的作品。</p>
+      </div>
+      <div class="about-grid">
+        <figure class="about-figure">
+          <img src="https://images.unsplash.com/photo-1512022333488-83f1e0db6a07?auto=format&fit=crop&w=800&q=80" alt="指尖gl小说编辑室书架，陈列着百合向原创小说书稿与样刊" loading="lazy" width="800" height="1066">
+        </figure>
+        <div class="about-card">
+          <h3>我们坚持的三件事</h3>
+          <ul>
+            <li><strong>内容分级透明：</strong>指尖gl小说对每部作品标注题材、情感浓度与更新节奏，读者在打开第一章之前就能判断是否合拍。</li>
+            <li><strong>编辑与作者共创：</strong>每位驻站作家配备固定责编，从大纲到终稿至少三轮会稿，避免风格漂移。</li>
+            <li><strong>读者反馈上桌：</strong>章节末尾的真心话会被整理成月度报告，直接影响后续更新与书单排序。</li>
+            <li><strong>低干扰阅读：</strong>页面无弹窗广告，字号、行距、夜间模式均可自由调节。</li>
+          </ul>
+          <p style="margin-top:1rem;color:var(--ink-soft)">自创立以来，指尖gl小说累计连载超过 1,240 部作品，形成以校园日常、都市职场、古风架空、轻幻想为主干的内容矩阵，并持续挖掘新锐作者的处女作。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="books" aria-labelledby="books-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-tag">Booklist</span>
+        <h2 id="books-title">指尖gl小说精选书单</h2>
+        <p>以下书单每季度更新一次，按题材标签筛选，支持关键词搜索。你可以为喜欢的作品点亮喜欢计数，也可以收藏稍后再读。</p>
+      </div>
+
+      <div class="filter-bar" role="search">
+        <div class="search-box">
+          <label for="bookSearch" class="visually-hidden" style="position:absolute;left:-9999px">搜索书名或作者</label>
+          <input id="bookSearch" type="search" placeholder="搜索书名、作者或标签，例如：校园" autocomplete="off">
+        </div>
+        <div class="tag-filters" role="group" aria-label="题材标签筛选">
+          <button class="tag-btn active" data-tag="全部">全部</button>
+          <button class="tag-btn" data-tag="校园">校园</button>
+          <button class="tag-btn" data-tag="职场">职场</button>
+          <button class="tag-btn" data-tag="古风">古风</button>
+          <button class="tag-btn" data-tag="幻想">幻想</button>
+          <button class="tag-btn" data-tag="治愈">治愈</button>
+        </div>
+        <p class="filter-count" id="filterCount" role="status" aria-live="polite">共 8 部作品</p>
+      </div>
+
+      <div class="cards" id="bookGrid">
+
+        <article class="card" data-tag="校园" data-keywords="晚自习 操场 校园 连载 长篇小说">
+          <div class="card-cover">
+            <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=600&q=80" alt="指尖gl小说《晚自习的灯》校园题材封面：傍晚教室窗边的桌面与台灯" loading="lazy" width="600" height="800">
+            <span class="card-badge">校园 · 连载中</span>
+          </div>
+          <div class="card-body">
+            <h3>《晚自习的灯》</h3>
+            <p class="card-meta">作者：沈栖 · 已更新 86 章</p>
+            <p>高三转校生与年级第一的沉默日常，从借一支笔开始，慢慢长成彼此措手不及的靠近。节奏克制，对话密集，适合喜欢细节流叙事的读者。</p>
+            <div class="card-foot">
+              <button class="count-btn" type="button" aria-pressed="false">♡ 喜欢 <span class="num">312</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="职场" data-keywords="都市 职场 女性 百合 中篇">
+          <div class="card-cover">
+            <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=600&q=80" alt="指尖gl小说《电梯到十二层》职场题材封面：城市写字楼玻璃幕墙与晴天光线" loading="lazy" width="600" height="800">
+            <span class="card-badge">职场 · 已完结</span>
+          </div>
+          <div class="card-body">
+            <h3>《电梯到十二层》</h3>
+            <p class="card-meta">作者：温故 · 全 48 章</p>
+            <p>两个项目组在年末冲刺里被迫合署办公，甲方需求反复、截止日期不断提前，唯一稳定的是一起加班之后走廊尽头的那场谈话。</p>
+            <div class="card-foot">
+              <button class="count-btn" type="button" aria-pressed="false">♡ 喜欢 <span class="num">528</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="古风" data-keywords="古风 架空 江湖 长篇 权谋">
+          <div class="card-cover">
+            <img src="https://images.unsplash.com/photo-1528164344705-47542687000d?auto=format&fit=crop&w=600&q=80" alt="指尖gl小说《听雪楼记》古风题材封面：雪落屋檐与木格窗棂" loading="lazy" width="600" height="800">
+            <span class="card-badge">古风 · 连载中</span>
+          </div>
+          <div class="card-body">
+            <h3>《听雪楼记》</h3>
+            <p class="card-meta">作者：云拾 · 已更新 134 章</p>
+            <p>北境商路尽头的楼阁里住着一位不问来客的账房，直到那柄断了穗的剑被放上柜台。古风架空设定完整，权谋线轻重得当。</p>
+            <div class="card-foot">
+              <button class="count-btn" type="button" aria-pressed="false">♡ 喜欢 <span class="num">764</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="治愈" data-keywords="治愈 日常 短篇集 甜品店 温暖">
+          <div class="card-cover">
+            <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=600&q=80" alt="指尖gl小说《周三的甜品店》治愈题材封面：面包架上陈列的手作面包" loading="lazy" width="600" height="800">
+            <span class="card-badge">治愈 · 短篇集</span>
+          </div>
+          <div class="card-body">
+            <h3>《周三的甜品店》</h3>
+            <p class="card-meta">作者：白栗 · 12 则短篇</p>
+            <p>街角甜品店每周三只卖一款蛋糕，来的人替别人挑口味，也顺便把自己没说出口的话讲给了店员听。每篇可独立阅读。</p>
+            <div class="card-foot">
+              <button class="count-btn" type="button" aria-pressed="false">♡ 喜欢 <span class="num">401</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="幻想" data-keywords="科幻 幻想 未来 百合 长篇">
+          <div class="card-cover">
+            <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=600&q=80" alt="指尖gl小说《零号观察者》幻想题材封面：夜色中蓝色星球弧线与星光" loading="lazy" width="600" height="800">
+            <span class="card-badge">幻想 · 连载中</span>
+          </div>
+          <div class="card-body">
+            <h3>《零号观察者》</h3>
+            <p class="card-meta">作者：灯漓 · 已更新 62 章</p>
+            <p>轨道站里唯一的语言学实习生负责翻译一段迟到三十年的讯号，发讯方却指明要她本人签收。设定扎实，情感推进不靠巧合。</p>
+            <div class="card-foot">
+              <button class="count-btn" type="button" aria-pressed="false">♡ 喜欢 <span class="num">289</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="校园" data-keywords="校园 游泳社 青春 长篇小说">
+          <div class="card-cover">
+            <img src="https://images.unsplash.com/photo-1530549387789-4c1017266635?auto=format&fit=crop&w=600&q=80" alt="指尖gl小说《泳道尽头是夏天》校园题材封面：阳光下泳池水面波纹" loading="lazy" width="600" height="800">
+            <span class="card-badge">校园 · 已完结</span>
+          </div>
+          <div class="card-body">
+            <h3>《泳道尽头是夏天》</h3>
+            <p class="card-meta">作者：南薄 · 全 64 章</p>
+            <p>校游泳队的替补与队长共享同一块泳道，训练表上每一次交接棒，都让两个人不得不更靠近一点。青春气息干净。</p>
+            <div class="card-foot">
+              <button class="count-btn" type="button" aria-pressed="false">♡ 喜欢 <span class="num">455</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="职场" data-keywords="都市 设计事务所 职场 中篇">
+          <div class="card-cover">
+            <img src="https://images.unsplash.com/photo-1521587760476-6c12a4b040da?auto=format&fit=crop&w=600&q=80" alt="指尖gl小说《稿纸上的一厘米》职场题材封面：书桌上摊开的设计草图与铅笔" loading="lazy" width="600" height="800">
+            <span class="card-badge">职场 · 连载中</span>
+          </div>
+          <div class="card-body">
+            <h3>《稿纸上的一厘米》</h3>
+            <p class="card-meta">作者：许迟 · 已更新 71 章</p>
+            <p>建筑事务所的两个主创为了一个公共图书馆方案争执了三个月，改到第七版图纸时，她们决定先把办公室的灯关掉。</p>
+            <div class="card-foot">
+              <button class="count-btn" type="button" aria-pressed="false">♡ 喜欢 <span class="num">233</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="古风" data-keywords="古风 乐队 江湖 短篇">
+          <div class="card-cover">
+            <img src="https://images.unsplash.com/photo-1513883049090-d0b7439799bf?auto=format&fit=crop&w=600&q=80" alt="指尖gl小说《琵琶行后传》古风题材封面：古琴与木质桌案的静物" loading="lazy" width="600" height="800">
+            <span class="card-badge">古风 · 短篇集</span>
+          </div>
+          <div class="card-body">
+            <h3>《琵琶行后传》</h3>
+            <p class="card-meta">作者：江又白 · 9 则短篇</p>
+            <p>沿着旧诗行的余韵重写江湖，每一则都以一件乐器为线索，讲述两位乐人从同台到同路的漫长默契。</p>
+            <div class="card-foot">
+              <button class="count-btn" type="button" aria-pressed="false">♡ 喜欢 <span class="num">198</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="治愈" data-keywords="治愈 书店 夜晚 日常 连载">
+          <div class="card-cover">
+            <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=600&q=80" alt="指尖gl小说《深夜书店不关门》治愈题材封面：书架间暖黄灯光与阅读角落" loading="lazy" width="600" height="800">
+            <span class="card-badge">治愈 · 连载中</span>
+          </div>
+          <div class="card-body">
+            <h3>《深夜书店不关门》</h3>
+            <p class="card-meta">作者：柏舟 · 已更新 55 章</p>
+            <p>一家只在夜里营业的书店，店员负责替客人找回他们曾经读过却没读完的那本书。慢节奏日常，章节短小。</p>
+            <div class="card-foot">
+              <button class="count-btn" type="button" aria-pressed="false">♡ 喜欢 <span class="num">347</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="method" aria-labelledby="method-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-tag">How it works</span>
+        <h2 id="method-title">在指尖gl小说怎么读、怎么选</h2>
+        <p>从第一次进入首页到追更到最后一章，我们把路径压缩成四步，尽量不让页面功能挡在文字前面。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <span class="step-no">STEP 01</span>
+          <h3>按题材筛，不按热度刷</h3>
+          <p>先在题材标签里选定方向，再用搜索框定位书名或作者。指尖gl小说的排序默认看更新稳定度与读者完读率，而非单纯的点击量。</p>
+        </div>
+        <div class="step">
+          <span class="step-no">STEP 02</span>
+          <h3>先读三章试水</h3>
+          <p>每部作品都提供前三章无门槛试读，页面标明字数与预计阅读时长，帮助你在两分钟内判断文风是否合拍。</p>
+        </div>
+        <div class="step">
+          <span class="step-no">STEP 03</span>
+          <h3>收藏与章节提醒</h3>
+          <p>点击收藏后，作品会进入个人书架；作者更新时可在通知里收到提醒，追更不再靠手动刷新的运气。</p>
+        </div>
+        <div class="step">
+          <span class="step-no">STEP 04</span>
+          <h3>留一句真心话</h3>
+          <p>读到触动处可在章节末尾留下短评，编辑会定期挑选有建设性的留言反馈给作者，让创作与阅读形成循环。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="strip-title">
+    <div class="wrap">
+      <div class="strip">
+        <div>
+          <h2 id="strip-title">指尖gl小说编辑部月度观察</h2>
+          <p>2026 年 12 月的站内数据与推荐调整：校园与治愈题材的完读率持续领先，职场线在年末迎来第二波阅读高峰；古风架空作品因设定扎实，长评率高出站内均值三成。</p>
+        </div>
+        <ul class="strip-list">
+          <li>本月新增连载 46 部，其中 11 部为作者处女作</li>
+          <li>读者夜间阅读时段集中在 22:00–24:00</li>
+          <li>短篇集平均完读率 82%，长篇小说 67%</li>
+          <li>书单「年末补完清单」上线首周收藏破万</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="authors" aria-labelledby="authors-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-tag">Authors</span>
+        <h2 id="authors-title">驻站作家</h2>
+        <p>我们更在意稳定的输出节奏与可信的人物动机。以下几位是当前站内活跃度较高的作者，点击卡片可查看简介。</p>
+      </div>
+      <div class="author-grid">
+        <article class="author-card">
+          <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=300&q=80" alt="驻站作家沈栖的头像，指尖gl小说校园题材作者" loading="lazy" width="300" height="300">
+          <h3>沈栖</h3>
+          <p class="author-role">校园 · 日常</p>
+          <p>擅长写午休、课间与考试前夜的细碎情绪，语句克制，被读者称为「把夏天写得很慢的人」。</p>
+        </article>
+        <article class="author-card">
+          <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=300&q=80" alt="驻站作家温故的头像，指尖gl小说职场题材作者" loading="lazy" width="300" height="300">
+          <h3>温故</h3>
+          <p class="author-role">都市 · 职场</p>
+          <p>十年行业经验转化为叙事素材，擅长把办公室里的对话写得既真实又不说教。</p>
+        </article>
+        <article class="author-card">
+          <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=300&q=80" alt="驻站作家云拾的头像，指尖gl小说古风架空题材作者" loading="lazy" width="300" height="300">
+          <h3>云拾</h3>
+          <p class="author-role">古风 · 架空</p>
+          <p>世界观搭建严谨，喜欢用器物与小人物侧写大时代，更新稳定，考据笔记公开可查。</p>
+        </article>
+        <article class="author-card">
+          <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=300&q=80" alt="驻站作家灯漓的头像，指尖gl小说幻想题材作者" loading="lazy" width="300" height="300">
+          <h3>灯漓</h3>
+          <p class="author-role">幻想 · 科幻</p>
+          <p>理工科背景，长篇设定自成一脉，情感线推进依靠事件与选择，很少依赖偶然。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-tag">FAQ</span>
+        <h2 id="faq-title">常见问题</h2>
+        <p>关于指尖gl小说的阅读规则、投稿方式与内容边界，我们整理了几个高频问题，点击即可展开。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">指尖gl小说的内容是否适合所有年龄读者？<span class="chev" aria-hidden="true">⌄</span></button>
+          <div class="faq-a"><p>站内作品分为全龄、青少年与成人向三档。分类标注位于作品封面与详情页顶部，阅读前可先确认标注，选择与自己预期相符的内容。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何收藏作品并接收更新提醒？<span class="chev" aria-hidden="true">⌄</span></button>
+          <div class="faq-a"><p>在作品卡片或详情页点击「收藏」即可加入书架，收藏状态会有明显的颜色变化。登入后可在通知中心开启章节更新提醒，提醒频率可在设置里调整。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">我是新作者，可以投稿吗？需要准备什么？<span class="chev" aria-hidden="true">⌄</span></button>
+          <div class="faq-a"><p>可以。指尖gl小说长期开放投稿入口，准备大纲、人物设定与前三章正文即可提交。编辑会在七个工作日内给出反馈，通过后进入签约与选题会流程。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">书单多久更新一次，推荐依据是什么？<span class="chev" aria-hidden="true">⌄</span></button>
+          <div class="faq-a"><p>精选书单按季度更新，依据包括完读率、读者长评质量、更新稳定度与题材代表性。编辑会避免单一类型霸榜，尽量让不同阅读偏好都找到入口。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">可以在手机上阅读吗？排版会乱吗？<span class="chev" aria-hidden="true">⌄</span></button>
+          <div class="faq-a"><p>页面采用响应式布局与流式排版，手机、平板、桌面端均可自适应。字号、行距与夜间模式支持手动调节，长章节会自动分屏，夜间阅读不刺眼。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="cta-title">
+    <div class="wrap">
+      <div class="cta-box">
+        <span class="section-tag">Subscribe</span>
+        <h2 id="cta-title">订阅指尖gl小说月度书单</h2>
+        <p style="color:var(--ink-soft);max-width:38rem;margin-inline:auto">每月一封邮件，包含新书试读、编辑部观察与作者访谈节选。也可以直接投稿，把你的故事放进下一期书单。</p>
+        <form class="cta-form" id="ctaForm" novalidate>
+          <label for="emailInput" style="position:absolute;left:-9999px">邮箱地址</label>
+          <input id="emailInput" type="email" placeholder="请输入你的邮箱地址" required>
+          <button class="btn btn-primary" type="submit">立即订阅</button>
+          <button class="btn btn-ghost" type="button" id="openSubmitBtn">我要投稿</button>
+        </form>
+        <p class="cta-msg" id="ctaMsg" role="status" aria-live="polite"></p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <h3>指尖gl小说</h3>
+      <p style="font-size:.92rem;color:#b0c5c0;max-width:28rem">以指尖gl小说为核心的原创百合向阅读社区，欢迎把自己的故事交给这里，也欢迎作为读者留下你的真心话。</p>
+    </div>
+    <div>
+      <h3>站内导航</h3>
+      <ul>
+        <li><a href="#about">关于指尖gl小说</a></li>
+        <li><a href="#books">精选书单</a></li>
+        <li><a href="#method">阅读方式</a></li>
+        <li><a href="#authors">驻站作家</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>参与方式</h3>
+      <ul>
+        <li><a href="#cta-title">作者投稿入口</a></li>
+        <li><a href="#books">读者书单反馈</a></li>
+        <li><a href="#faq">阅读分级说明</a></li>
+        <li><a href="#top">返回页面顶部</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">
+    <span>© 2026 指尖gl小说 原创内容平台</span>
+    <span>页面内容为品牌展示用途，作品信息以站内发布为准</span>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal">
+    <h3 id="submitTitle">指尖gl小说投稿入口</h3>
+    <p>请填写基本投稿信息，编辑会在七个工作日内与你联系。建议附上大纲、人物设定与前三章正文。</p>
+    <form id="submitForm" novalidate>
+      <label for="penName" style="font-size:.9rem;color:var(--ink-soft)">笔名</label>
+      <input id="penName" type="text" placeholder="例如：沈栖" required>
+      <label for="genre" style="font-size:.9rem;color:var(--ink-soft)">题材方向</label>
+      <input id="genre" type="text" placeholder="校园 / 职场 / 古风 / 幻想 / 治愈">
+      <label for="intro" style="font-size:.9rem;color:var(--ink-soft)">作品简介</label>
+      <textarea id="intro" placeholder="用三到五句话说明故事主线与人物关系"></textarea>
+      <button class="close-btn" type="submit">提交投稿信息</button>
+    </form>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 导航当前项高亮 */
+  var navLinks = Array.prototype.slice.call(mainNav.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){
+    var id = a.getAttribute('href').slice(1);
+    return document.getElementById(id);
+  }).filter(Boolean);
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          var id = en.target.id;
+          navLinks.forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href') === '#' + id);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+
+  /* 搜索与标签筛选 */
+  var grid = document.getElementById('bookGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var tagBtns = Array.prototype.slice.call(document.querySelectorAll('.tag-btn'));
+  var searchInput = document.getElementById('bookSearch');
+  var filterCount = document.getElementById('filterCount');
+  var currentTag = '全部';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tag = card.getAttribute('data-tag');
+      var text = (card.textContent + ' ' + (card.getAttribute('data-keywords')||'')).toLowerCase();
+      var tagOk = (currentTag === '全部') || (tag === currentTag);
+      var kwOk = (!kw) || text.indexOf(kw) !== -1;
+      var visible = tagOk && kwOk;
+      card.style.display = visible ? '' : 'none';
+      if(visible) shown++;
+    });
+    var old = grid.querySelector('.empty-tip');
+    if(shown === 0){
+      if(!old){
+        var tip = document.createElement('div');
+        tip.className = 'empty-tip';
+        tip.textContent = '没有找到匹配的作品，试试其他书名、作者或题材标签。';
+        grid.appendChild(tip);
+      }
+      filterCount.textContent = '共 0 部作品';
+    }else{
+      if(old) old.remove();
+      filterCount.textContent = '共 ' + shown + ' 部作品';
+    }
+  }
+
+  tagBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      currentTag = btn.getAttribute('data-tag');
+      tagBtns.forEach(function(b){
+        b.classList.toggle('active', b === btn);
+        b.setAttribute('aria-pressed', b === btn ? 'true' : 'false');
+      });
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('search', applyFilter);
+
+  /* 点赞计数 */
+  grid.addEventListener('click', function(e){
+    var countBtn = e.target.closest('.count-btn');
+    if(countBtn){
+      var numEl = countBtn.querySelector('.num');
+      var n = parseInt(numEl.textContent, 10);
+      var liked = countBtn.classList.toggle('liked');
+      numEl.textContent = liked ? n + 1 : n - 1;
+      countBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      showToast(liked ? '已为这部指尖gl小说点亮喜欢' : '已取消喜欢');
+      return;
+    }
+    var favBtn = e.target.closest('.fav-btn');
+    if(favBtn){
+      var faved = favBtn.classList.toggle('faved');
+      favBtn.textContent = faved ? '已收藏' : '收藏';
+      favBtn.setAttribute('aria-pressed', faved ? 'true' : 'false');
+      showToast(faved ? '已加入书架，更新时会提醒你' : '已从书架移除');
+    }
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyLinkBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，快分享给同好吧');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* FAQ 折叠 */
+  document.getElementById('faqList').addEventListener('click', function(e){
+    var btn = e.target.closest('.faq-q');
+    if(!btn) return;
+    var item = btn.parentElement;
+    var open = item.classList.toggle('open');
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+
+  /* 订阅表单 */
+  var ctaForm = document.getElementById('ctaForm');
+  var ctaMsg = document.getElementById('ctaMsg');
+  ctaForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var input = document.getElementById('emailInput');
+    var val = (input.value || '').trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val)){
+      ctaMsg.textContent = '请输入有效的邮箱地址，例如 name@example.com';
+      input.focus();
+      return;
+    }
+    ctaMsg.textContent = '订阅成功，下一期指尖gl小说月度书单将发送至 ' + val;
+    input.value = '';
+  });
+
+  /* 投稿弹窗 */
+  var modal = document.getElementById('submitModal');
+  var openBtn = document.getElementById('openSubmitBtn');
+  function openModal(){ modal.classList.add('show'); document.getElementById('penName').focus(); }
+  function closeModal(){ modal.classList.remove('show'); }
+  openBtn.addEventListener('click', openModal);
+  modal.addEventListener('click', function(e){
+    if(e.target === modal) closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') closeModal();
+  });
+  document.getElementById('submitForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var pen = document.getElementById('penName').value.trim();
+    if(!pen){
+      showToast('请先填写笔名');
+      return;
+    }
+    closeModal();
+    e.target.reset();
+    showToast('投稿信息已收到，编辑将在七个工作日内联系你');
+  });
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    backTop.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "指尖gl小说",
+  "url": "https://www.zhiqiang-gl-novel.example.com/",
+  "description": "指尖gl小说是专注女性情感书写的原创阅读平台，提供百合向长篇连载、短篇集与季度书单推荐。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.zhiqiang-gl-novel.example.com/search?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+</body>
+</html>
